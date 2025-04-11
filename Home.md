@@ -1,8 +1,8 @@
-## 노디(Nody) Wiki
+# 노디(Nody) Wiki
 
 > "누군가의 지금이, 이곳에 머물다 — 노디"
 
-### 📌 프로젝트 개요 (Project Overview)
+## 📌 프로젝트 개요 (Project Overview)
 
 노디(Nody)는 사용자의 **로그를 지도 위에 기록**하고, 특정 장소나 공통의 이벤트/이슈에 대한 **감정과 이야기(스레드)를 타인과 익명 기반으로 공유**하며 소통할 수 있는 공간을 제공합니다.
 
@@ -16,7 +16,7 @@
 
 ---
 
-### ✨ 주요 기능 (Key Features)
+## ✨ 주요 기능 (Key Features)
 
 *   **지도 기반 기록 및 공유**
     *   장소를 기반으로 로그를 기록하고, 지도 위에 시각화합니다. (공개/비공개 설정 가능)
@@ -28,7 +28,7 @@
 
 ---
 
-### 💻 기술 스택 (Technology Stack)
+## 💻 기술 스택 (Technology Stack)
 
 *   **Backend:** Java, Spring Boot, JPA (Hibernate), JUnit
 *   **Database:** MySQL, Redis (캐싱, 세션 등), Elasticsearch (검색, 위치 기반 쿼리)
@@ -37,7 +37,7 @@
 
 ---
 
-### 🚀 Wiki 네비게이션 (Wiki Navigation)
+## 🚀 Wiki 네비게이션 (Wiki Navigation)
 
 Wiki의 다른 페이지들을 통해 더 자세한 정보를 얻을 수 있습니다.
 
