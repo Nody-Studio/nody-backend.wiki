@@ -16,7 +16,7 @@
 
 ---
 
-## ✨ 주요 기능 (Key Features)
+### ✨ 주요 기능 (Key Features)
 
 *   **지도 기반 기록 및 공유**
     *   장소를 기반으로 로그를 기록하고, 지도 위에 시각화합니다. (공개/비공개 설정 가능)
@@ -28,7 +28,7 @@
 
 ---
 
-## 💻 기술 스택 (Technology Stack)
+### 💻 기술 스택 (Technology Stack)
 
 *   **Backend:** Java, Spring Boot, JPA (Hibernate), JUnit
 *   **Database:** MySQL, Redis (캐싱, 세션 등), Elasticsearch (검색, 위치 기반 쿼리)
@@ -37,7 +37,7 @@
 
 ---
 
-## 🚀 Wiki 네비게이션 (Wiki Navigation)
+### 🚀 Wiki 네비게이션 (Wiki Navigation)
 
 Wiki의 다른 페이지들을 통해 더 자세한 정보를 얻을 수 있습니다.
 
